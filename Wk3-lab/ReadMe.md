@@ -24,7 +24,7 @@ or you can download from Google Drive:
 https://drive.google.com/drive/u/1/folders/1aHtgOh7U9mQhkN8VHU7ctTyaDg5KbuJx
 ```
 
-![JTR](./img/JTR.JPG)
+![JTR](./img/jtr/JTR.JPG)
 
 - Download Johnny GUI from official website:
 
@@ -33,29 +33,29 @@ https://openwall.info/wiki/john/johnny
 or you can download from Google Drive: 
 https://drive.google.com/drive/u/1/folders/1aHtgOh7U9mQhkN8VHU7ctTyaDg5KbuJx
 ```
-![GUI](./img/jtr-gui.JPG)
+![GUI](./img/jtr/jtr-gui.JPG)
 
 - Run the setup file & install Johnny as shown in below:
 
-![Johnny-setup](./img/johnny-setup.JPG)
+![Johnny-setup](./img/jtr/johnny-setup.JPG)
 
-![Johnny-setup](./img/install-johnny.JPG)
+![Johnny-setup](./img/jtr/install-johnny.JPG)
 
-![Johnny-setup](./img/name-johnny.JPG)
+![Johnny-setup](./img/jtr/name-johnny.JPG)
 
-![Johnny-setup](./img/johnny-install.JPG)
+![Johnny-setup](./img/jtr/johnny-install.JPG)
 
-![Johnny-setup](./img/finish-setup.JPG)
+![Johnny-setup](./img/jtr/finish-setup.JPG)
 
 - Click on settings & browse
 
-![Setting](./img/setting.JPG)
+![Setting](./img/jtr/setting.JPG)
 
-![Setting](./img/run.JPG)
+![Setting](./img/jtr/run.JPG)
 
-![Setting](./img/john.JPG)
+![Setting](./img/jtr/john.JPG)
 
-![Setting](./img/install-john.JPG)
+![Setting](./img/jtr/install-john.JPG)
 
 
 - Download the encrypted PDF file to your PC: Open the hash website & upload your pdf file to find its hash:
@@ -63,32 +63,32 @@ https://drive.google.com/drive/u/1/folders/1aHtgOh7U9mQhkN8VHU7ctTyaDg5KbuJx
 ```bash
 https://www.onlinehashcrack.com/tools-pdf-hash-extractor.php
 ```
-![homepage](./img/hash-hm.JPG)
+![homepage](./img/jtr/hash-hm.JPG)
 
-![homepage](./img/extract-hash.JPG)
+![homepage](./img/jtr/extract-hash.JPG)
 
-![homepage](./img/notepad-hash.JPG)
+![homepage](./img/jtr/notepad-hash.JPG)
 
-![homepage](./img/hash-txt.JPG)
+![homepage](./img/jtr/hash-txt.JPG)
 
 
 - Open Johnny again and click on ‘Open password file’:
 
-![Passworded-file](./img/open-password-file.JPG)
+![Passworded-file](./img/jtr/open-password-file.JPG)
 
 - Browse to the hash1.txt file that you have just saved & click on Open:
 
-![Passworded-file](./img/password-file.JPG)
+![Passworded-file](./img/jtr/password-file.JPG)
 
 - Click on ‘Start new attack’ and copy the generated password:
 
-![Passworded-file](./img/start-attack.JPG)
+![Passworded-file](./img/jtr/start-attack.JPG)
 
 - Open the file and input the generated password.
 
-![Passworded-file](./img/open-file.JPG)
+![Passworded-file](./img/jtr/open-file.JPG)
 
-![Passworded-file](./img/congrats.JPG)
+![Passworded-file](./img/jtr/congrats.JPG)
 
 
 # PASSWORD CRACKING WITH NETWORKWALKS TOOLS
