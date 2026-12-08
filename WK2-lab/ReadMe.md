@@ -218,3 +218,120 @@ Maltego
 **Task2:** Find all email addresses related to the target organization 
 domain networkwalks.com (with due permission).
 
+
+## PROJECT MODULE 4
+
+### FOOTPRINTING & RECONNAISSANCE ATTACKS WITH theHARVESTER
+
+### PROJECT REVIEW
+
+theHarvester is a footprinting tool which is used for gathering information of emails, sub-domains, hosts, employee names, open ports and banners from different public sources like search engines, PGP key servers and SHODAN computer database. It has been developed in Python. theHarvester comes pre-installed in Kali Linux. Simply, just start it using commands shown in this lab.
+
+What we will do in this module?
+In this module, we will learn how to gather the list of email IDs related to a target organization using theHarvester tool.
+
+### PROJECT TASKS
+
+1. Task 1: Find email IDs & sub-domains related to a target organization microsoft.com using the theHarvester tool in Kali Linux with Baidu. Set the limit of number of results to 1000.
+
+- Open theHarvester tool in Kali Linux from the menu:
+
+![theHarvester](./img/theharvester/theHarvester.JPG)
+
+- Read the usage instructions & guidelines:
+
+![guideline](./img/theharvester/guideline.JPG)
+
+**Note:** Guideline shows that currently these sources are supported:
+baidu, bevigil, bitbucket, brave, bufferoverun, builtwith, censys, certspotter, chaos, commoncrawl, criminalip, crtsh, dehashed, dnsdumpster, duckduckgo, fofa, fullhunt, github-code, git, haveibeenpwned, hudsonrock, hunter, hunterhow, intelx, leakix, leaklookup, netlas, onyphe, otx, pentesttools, projectdiscovery, rapiddns, robtex, rocketreach, securityscorecard, security, subdomaincenter, subdomainfinderc99, thc, threatcrowd, tomba, urlscan, venacus, virustotal, waybackarchive, whoisxml, windvane, yahoo, zoomeye
+
+- In the terminal windows, type below command to start theHarvester & search for the required detail using Baidu:
+
+```bash
+theHarvester -d microsoft.com -l 1000 -b baidu
+```
+![file](./img/theharvester/file.JPG)
+
+Here -d is the target domain, -l limits the number of results, and -b sets the data source. theHarvester then extracts the details and shows them on screen. Scroll down to see the emails and hosts.
+
+- Save the output in a text file.
+
+2. Task 2: Find email IDs & sub-domains related to a target organization microsoft.com using the theHarvester tool in Kali Linux with all sources. Set the limit of number of results to 50.
+
+- Open a new terminal window in Kali Linux:
+
+![kali-linux](./img/theharvester/kali.JPG)
+
+- In the terminal windows, type below command to start theHarvester & search for the required detail using all:
+
+```bash
+theHarvester -d microsoft.com -l 50 -b all
+```
+
+![all](./img/theharvester/test.JPG)
+
+- Save the output in a text file.
+
+WHY FOOTPRINTING WITH THEHARVESTER MATTERS?
+
+theHarvester collects emails, sub-domains and hosts from dozens of public sources without ever touching the target directly. Each harvested email is a possible target for phishing and password attacks. Each sub-domain is another door into the organization that a defender may have forgotten about. Because the tool only reads public data, the target never knows it is being studied, which is exactly why this kind of passive recon is so powerful and so hard to detect. Defenders run the same tool on themselves to see what an attacker would see, and then reduce what they leak.
+
+
+## PROJECT MODULE 5
+
+### NETWORK SCANNING WITH ZENMAP
+
+### PROJECT REVIEW
+
+Zenmap is the official GUI version of Nmap which can be used on Windows PC. It is a security scanner software tool which is used by Cybersecurity professionals & Hackers. It is a multi-platform (Linux, Windows, Mac OS X, BSD, etc.) free and open source application which aims to make Nmap easy for beginners to use while providing advanced features for experienced Nmap users. Frequently used scans can be saved as profiles to make them easy to run repeatedly.
+
+### PROJECT TAASKS
+
+1. Task1: Download & install Zenmap from official website on your Windows PC 
+
+- Download & install Zenmap from official website on your Windows PC: 
+
+```bash
+https://nmap.org/download.html
+```
+
+![download](./img/zemap/download-nmap.JPG)
+
+- Run the setup file after download & follow as in below:
+
+![install](./img/zemap/nmap-install.JPG)
+
+![install](./img/zemap/next.JPG)
+
+![install](./img/zemap/install.JPG)
+
+![install](./img/zemap/complete.JPG)
+
+![install](./img/zemap/create-shortcut.JPG)
+
+![install](./img/zemap/finish.JPG)
+
+2. Task2: Find your local IP address & your LAN subnet
+
+- Find your local IP address & your LAN subnet: Open CMD & run ipconfig command to find your PC’s local IP address & your local LAN subnet:
+
+![ipconfig](./img/zemap/ipconfig.JPG)
+
+
+Task3     Find the list of live hosts/PC’s in your IP subnet
+
+- Find the list of live hosts/PC’s in your IP subnet:
+Open Zenmap, input the local LAN subnet & select Ping Scan to find the list of live hosts in your subnet: 
+
+![scan](./img/zemap/scan.JPG)
+
+4. Task4: How many hosts are live in your subnet?
+
+
+5. Task5: What are the IP addresses of the live hosts?
+
+
+6. Task6: What are the MAC addresses of the live hosts?
+
+
+7. Task7: Display & save the output topology in PDF Format on your desktop
