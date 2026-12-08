@@ -182,7 +182,6 @@ A .sql file is a database backup in raw text format. It contains SQL commands us
 Present this SQL data as a readable table showing name, job title, department and monthly salary.
 ```
 
-```bash
 ## Medi-Roza Hospital – Staff Directory
 
 | No. | Name | Job Title | Department | Monthly Salary (ZAR) |
@@ -223,7 +222,6 @@ Present this SQL data as a readable table showing name, job title, department an
 - **Total Employees:** 30
 - **Total Monthly Payroll:** R1,967,000
 - **Currency:** South African Rand (ZAR)
-```
 
 ![staff](./img/staff.JPG)
 
@@ -235,7 +233,6 @@ Present this SQL data as a readable table showing shareholder name, share percen
 
 ![shareholder](./img/shareholder.JPG)
 
-```bash
 ## Medi-Roza Hospital – Shareholder Register
 
 | No. | Shareholder Name | Share Percentage | Share Class |
@@ -251,7 +248,6 @@ Present this SQL data as a readable table showing shareholder name, share percen
 | 9 | Michael Roberts | 6.00% | Ordinary |
 | 10 | Dr. Vikram Chetty | 4.00% | Preferential |
 | | **Total** | **100.00%** | |
-```
 
 - Connect the clue back to the staff table: A good pentest report does not just show findings in isolation. It traces the full chain so the client understands how one weakness led to another.
 
@@ -268,7 +264,6 @@ Write a professional penetration testing report for the client.
 
 1. Findings Summary
 
-```bash
 ## Vulnerability Assessment Summary
 
 | No. | Vulnerability | Location | Risk |
@@ -280,7 +275,6 @@ Write a professional penetration testing report for the client.
 | 5 | Sensitive metadata left in patient PDF files | `patient_report_3.pdf` | Medium |
 | 6 | Forgotten backup folder with directory listing enabled | `old/` | Critical |
 | 7 | Confidential staff salaries and shareholder data in plain text | `old/mediroza_db_backup_2019.sql` | Critical |
-```
 
 
 **Recommendations and Remediation**
